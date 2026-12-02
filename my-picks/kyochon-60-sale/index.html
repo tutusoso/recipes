@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>교촌치킨 60% 할인 받는 법 🍗</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍗</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gaegu:wght@400;700&family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-font-smoothing: antialiased; }
+  body {
+    font-family: 'Noto Sans KR', sans-serif;
+    background: #ffffff;
+    color: #262626;
+    line-height: 1.55;
+    letter-spacing: -0.01em;
+    min-height: 100dvh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px 18px;
+  }
+
+  .modal {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 28px 22px 22px;
+    max-width: 380px;
+    width: 100%;
+    text-align: center;
+    box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.08), 0 4px 24px rgba(0, 0, 0, 0.06);
+    animation: modalIn 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+  }
+  @keyframes modalIn {
+    from { opacity: 0; transform: scale(0.92) translateY(12px); }
+    to { opacity: 1; transform: scale(1) translateY(0); }
+  }
+
+  .modal-icon { font-size: 36px; margin-bottom: 6px; }
+  .modal-title {
+    font-family: 'Gaegu', sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    color: #262626;
+    margin-bottom: 10px;
+  }
+  .modal-desc {
+    font-size: 13.5px;
+    color: #8e8e8e;
+    margin-bottom: 16px;
+    line-height: 1.6;
+  }
+  .modal-keyword {
+    background: #fafafa;
+    border: 1.5px dashed #dbdbdb;
+    border-radius: 12px;
+    padding: 16px;
+    margin-bottom: 16px;
+  }
+  .modal-keyword-label {
+    font-size: 11px;
+    color: #0095f6;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    margin-bottom: 4px;
+  }
+  .modal-keyword-value {
+    font-family: 'Gaegu', sans-serif;
+    font-size: 24px;
+    color: #262626;
+    line-height: 1.3;
+    font-weight: 700;
+  }
+  .modal-cta {
+    display: block;
+    width: 100%;
+    background: #0095f6;
+    color: #fff;
+    padding: 13px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 15px;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+    transition: background 0.15s;
+  }
+  .modal-cta:hover { background: #1aa1f7; }
+  .modal-subtext {
+    font-size: 10.5px;
+    color: #c7c7c7;
+    margin-top: 6px;
+  }
+
+  .toast {
+    position: fixed;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%) translateY(20px);
+    background: #262626;
+    color: #fff;
+    padding: 12px 20px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 600;
+    opacity: 0;
+    transition: opacity 0.3s, transform 0.3s;
+    z-index: 2000;
+    pointer-events: none;
+  }
+  .toast.show {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+
+  .steps { text-align:left;background:rgba(120,120,128,0.08);border-radius:12px;padding:12px 14px;margin-bottom:14px; }
+  .step { display:flex;align-items:flex-start;gap:10px;padding:5px 0;font-size:13.5px;color:#555;line-height:1.5; }
+  .num { flex-shrink:0;width:22px;height:22px;border-radius:50%;background:#0095f6;color:#fff;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;margin-top:1px; }
+  .note { font-size:12px;color:#8e8e8e;text-align:left;margin:-4px 2px 18px;line-height:1.6; }
+  .tip { background:#fff8ec;border:1.5px dashed #f3c98b;border-radius:12px;padding:14px;margin-bottom:14px;text-align:left; }
+  .tip-label { font-size:11px;color:#e08a1e;font-weight:700;letter-spacing:0.06em;margin-bottom:4px; }
+  .tip-text { font-size:13.5px;color:#444;line-height:1.6; }
+  .price { font-family:'Gaegu',sans-serif;font-size:26px;font-weight:700;color:#262626;margin:2px 0 10px; }
+  .price s { color:#bbb;font-size:20px;margin-right:6px; }
+</style>
+</head>
+<body>
+
+  <div class="modal">
+    <div class="modal-icon">🍗</div>
+    <div class="modal-title">교촌치킨 60% 할인 받는 법</div>
+    <div class="price"><s>20,000원</s>→ 8,000원</div>
+    <p class="modal-desc">12월 2일 ~ 12월 6일, 딱 5일만 돼요</p>
+
+    <div class="steps">
+      <div class="step"><span class="num">1</span><span><strong>땡겨요</strong> 앱에서 땡겨요페이에<br><strong>신한 SOL트래블J</strong> 또는 <strong>SOL트립앤J 체크카드</strong> 등록</span></div>
+      <div class="step"><span class="num">2</span><span>땡겨요 앱에서 교촌치킨<br><strong>2만원 이상</strong> 담기</span></div>
+      <div class="step"><span class="num">3</span><span>결제할 때 <strong>12,000원 할인</strong> 적용하면 끝!</span></div>
+    </div>
+    <p class="note">· 한 사람당 1번만 돼요<br>· 할인 예산이 다 떨어지면 일찍 끝날 수 있어요</p>
+
+    <div class="tip">
+      <div class="tip-label">🍯 꿀팁</div>
+      <div class="tip-text">교촌 허니 생각날 때 집에서 데워 먹는<br>가성비 순살치킨도 찾아왔어요<br>쿠팡 후기가 3만 개 넘어요!</div>
+    </div>
+
+    <a class="modal-cta" href="https://influencers.coupang.com/s/dkanrjsk?track=eL5jd3djpP9mfcjUePTuv-lvoklXXXCk8MFczqZfRMmpj-GTxdfrc4AOzTIPIeQjP6qdQmBKKSHSf6jbxZVwVEDI9VN9HDJlnKS72_1QQxb62OcC4tS7r-d48I7M7Ky89w38POrQlQ4zKdihrxNL-6xERq32g0atutFqo0Eeua_x3GaIQ0Wm8g==">
+      가성비 치킨 바로가기 →
+    </a>
+    <p class="modal-subtext">이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+  </div>
+
+</body>
+</html>
