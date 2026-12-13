@@ -508,7 +508,7 @@
       <div class="modal-icon">🥬</div>
       <div class="modal-title">핵심재료</div>
       <p class="modal-desc">
-        쿠팡 <strong style="color:#d9972e;">검색창에 645. 바삭 배추전 핵심재료</strong> 검색하시면<br>바로 나와요 👇
+        아래 버튼 누르면 쿠팡 스토어 <strong style="color:#d9972e;">제일 상단</strong>에<br>핵심재료가 바로 떠 있어요 👇
       </p>
 
       <div class="modal-keyword-box">
@@ -517,9 +517,9 @@
       </div>
 
 
-      <div style="text-align:left;background:rgba(120,120,128,0.08);border-radius:12px;padding:12px 14px;margin-bottom:16px;"><div style="display:flex;align-items:center;gap:10px;padding:5px 0;font-size:13.5px;color:#555;line-height:1.5;"><span style="flex-shrink:0;width:22px;height:22px;border-radius:50%;background:#0095f6;color:#fff;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;">1</span><span>아래 버튼 누르면 쿠팡으로 이동돼요</span></div><div style="display:flex;align-items:center;gap:10px;padding:5px 0;font-size:13.5px;color:#555;line-height:1.5;"><span style="flex-shrink:0;width:22px;height:22px;border-radius:50%;background:#0095f6;color:#fff;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;">2</span><span>키워드는 <strong>자동으로 복사</strong>돼있어요</span></div><div style="display:flex;align-items:center;gap:10px;padding:5px 0;font-size:13.5px;color:#555;line-height:1.5;"><span style="flex-shrink:0;width:22px;height:22px;border-radius:50%;background:#0095f6;color:#fff;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;">3</span><span>쿠팡 검색창에 <strong>붙여넣기</strong>만 하면 끝!</span></div></div>
+      <div style="text-align:left;background:rgba(120,120,128,0.08);border-radius:12px;padding:12px 14px;margin-bottom:16px;"><div style="display:flex;align-items:center;gap:10px;padding:5px 0;font-size:13.5px;color:#555;line-height:1.5;"><span style="flex-shrink:0;width:22px;height:22px;border-radius:50%;background:#0095f6;color:#fff;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;">1</span><span>아래 버튼 누르면 쿠팡 스토어로 이동돼요</span></div><div style="display:flex;align-items:center;gap:10px;padding:5px 0;font-size:13.5px;color:#555;line-height:1.5;"><span style="flex-shrink:0;width:22px;height:22px;border-radius:50%;background:#0095f6;color:#fff;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;">2</span><span><strong>제일 상단 '바로 이 상품'</strong>에 있어요</span></div><div style="display:flex;align-items:center;gap:10px;padding:5px 0;font-size:13.5px;color:#555;line-height:1.5;"><span style="flex-shrink:0;width:22px;height:22px;border-radius:50%;background:#0095f6;color:#fff;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;">3</span><span>혹시 안 보이면 키워드가 <strong>복사</strong>돼 있으니 스토어에서 검색하세요</span></div></div>
       <button type="button" class="modal-cta" id="goCoupangBtn1">
-        키워드 복사하고 바로가기 →
+        핵심재료 바로 보러가기 →
       </button>
       <p class="modal-subtext">쿠팡 파트너스를 통해 수수료를 받습니다.</p>
     </div>
@@ -527,7 +527,7 @@
 
   
   <script>
-    var COUPANG_URL = 'https://influencers.coupang.com/s/dkanrjsk';
+    var COUPANG_URL = 'https://influencers.coupang.com/s/dkanrjsk?track=QKIznM3l9HfotiguQIenBKbxoXhtnIsh1Tp1l0IJRNtPx78Ew1ywrCAnh6qFz_gkDGN-fhxWY73LS0fmU_I1HODz4tPElfF02GUGFWvF74BorOKzBXKn-htQS1BESKlMyjCchvRnx5JiLVso3SI67B8AStgchADT2RE2-bf26w8r9scxyOSvHg==';
     var KEYWORDS = {
       secretModal1: '645. 바삭 배추전 핵심재료'
     };
@@ -550,12 +550,12 @@
         var btn = this;
         var keyword = KEYWORDS[modalId];
         copyKeyword(keyword);
-        btn.textContent = '키워드 복사하고 이동 중...';
+        btn.textContent = '쿠팡으로 이동 중...';
         btn.style.opacity = '0.7';
         btn.style.pointerEvents = 'none';
         var encoded = encodeURIComponent(keyword);
         setTimeout(function() {
-          window.location.href = COUPANG_URL + '#:~:text=' + encoded;
+          window.location.href = COUPANG_URL;
         }, 800);
       });
     }
