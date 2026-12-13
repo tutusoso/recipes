@@ -481,6 +481,7 @@
     <div class="cta-section">
       <h2>이 바삭함의 비밀,<br><span>⭐핵심재료⭐</span>였어요 🥬</h2>
       <button type="button" class="cta-btn" onclick="openModal('secretModal1')">핵심재료 확인하기</button>
+      <p style="margin-top:10px;font-size:12px;color:#999;">쿠팡 파트너스 활동의 일환으로 일정 수수료를 제공받습니다</p>
     </div>
 
     <div class="share-section">
@@ -502,30 +503,6 @@
 
   <div class="toast" id="toast"></div>
 
-  <div class="modal-overlay" id="secretModal1" onclick="if(event.target.id==='secretModal1') closeModal('secretModal1')">
-    <div class="modal">
-      <div class="modal-handle"></div>
-      <div class="modal-icon">🥬</div>
-      <div class="modal-title">핵심재료</div>
-      <p class="modal-desc">
-        아래 버튼 누르면 쿠팡 스토어 <strong style="color:#d9972e;">제일 상단</strong>에<br>핵심재료가 바로 떠 있어요 👇
-      </p>
-
-      <div class="modal-keyword-box">
-        <div class="modal-keyword-label">🔍 검색 키워드</div>
-        <div class="modal-keyword-value" style="font-size:18px;">645. 바삭 배추전 핵심재료</div>
-      </div>
-
-
-      <div style="text-align:left;background:rgba(120,120,128,0.08);border-radius:12px;padding:12px 14px;margin-bottom:16px;"><div style="display:flex;align-items:center;gap:10px;padding:5px 0;font-size:13.5px;color:#555;line-height:1.5;"><span style="flex-shrink:0;width:22px;height:22px;border-radius:50%;background:#0095f6;color:#fff;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;">1</span><span>아래 버튼 누르면 쿠팡 스토어로 이동돼요</span></div><div style="display:flex;align-items:center;gap:10px;padding:5px 0;font-size:13.5px;color:#555;line-height:1.5;"><span style="flex-shrink:0;width:22px;height:22px;border-radius:50%;background:#0095f6;color:#fff;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;">2</span><span><strong>제일 상단 '바로 이 상품'</strong>에 있어요</span></div><div style="display:flex;align-items:center;gap:10px;padding:5px 0;font-size:13.5px;color:#555;line-height:1.5;"><span style="flex-shrink:0;width:22px;height:22px;border-radius:50%;background:#0095f6;color:#fff;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;">3</span><span>혹시 안 보이면 키워드가 <strong>복사</strong>돼 있으니 스토어에서 검색하세요</span></div></div>
-      <button type="button" class="modal-cta" id="goCoupangBtn1">
-        핵심재료 바로 보러가기 →
-      </button>
-      <p class="modal-subtext">쿠팡 파트너스를 통해 수수료를 받습니다.</p>
-    </div>
-  </div>
-
-  
   <script>
     var COUPANG_URL = 'https://influencers.coupang.com/s/dkanrjsk?track=QKIznM3l9HfotiguQIenBKbxoXhtnIsh1Tp1l0IJRNtPx78Ew1ywrCAnh6qFz_gkDGN-fhxWY73LS0fmU_I1HODz4tPElfF02GUGFWvF74BorOKzBXKn-htQS1BESKlMyjCchvRnx5JiLVso3SI67B8AStgchADT2RE2-bf26w8r9scxyOSvHg==';
     var KEYWORDS = {
@@ -533,11 +510,11 @@
     };
 
     function openModal(id) {
-      document.getElementById(id).classList.add('active');
-      document.body.classList.add('modal-open');
+      window.location.href = COUPANG_URL;
     }
     function closeModal(id) {
-      document.getElementById(id).classList.remove('active');
+      var el = document.getElementById(id); if (!el) return;
+      el.classList.remove('active');
       document.body.classList.remove('modal-open');
     }
     function closeAllModals() {
@@ -559,7 +536,6 @@
         }, 800);
       });
     }
-    wireCoupangButton('goCoupangBtn1', 'secretModal1');
 
     function copyKeyword(keyword) {
       if (navigator.clipboard) {
